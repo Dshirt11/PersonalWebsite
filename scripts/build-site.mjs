@@ -1,0 +1,25 @@
+import { copyFile, mkdir, rm } from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const outputDirectory = path.join(projectRoot, "_site");
+const siteFiles = [
+  "index.html",
+  "cv.html",
+  "assets/css/styles.css",
+  "assets/js/script.js",
+  "assets/images/tempPhoto.jpeg",
+  "assets/images/robot.jpeg",
+  "assets/images/whopHackathon.jpeg",
+  "assets/images/tinesHackathon.jpg",
+  "assets/documents/CV.docx",
+];
+
+await rm(outputDirectory, { recursive: true, force: true });
+
+for (const file of siteFiles) {
+  const destination = path.join(outputDirectory, file);
+  await mkdir(path.dirname(destination), { recursive: true });
+  await copyFile(path.join(projectRoot, file), destination);
+}
