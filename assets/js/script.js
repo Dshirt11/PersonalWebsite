@@ -111,6 +111,66 @@ const projects = [
     caption: "TINES HACKATHON"
   },
   {
+    category: "LEARNING EXPERIENCE",
+    context: "GUEST TALK",
+    title: "Tool\nPositionality",
+    description: "A guest session at the University of Limerick exploring positionality and identity in the context of research, engineering, and wellbeing.",
+    tags: ["Identity", "Research", "Guest Talk"],
+    footer: "University of Limerick",
+    image: "assets/images/brirgit.jpg",
+    imageAlt: "A speaker presents a positionality statement to a lecture hall.",
+    visual: "template",
+    caption: "GUEST TALK"
+  },
+  {
+    category: "LEARNING EXPERIENCE",
+    context: "CAREERSLAB",
+    title: "Problems,\nPivots, Profits",
+    description: "Eoin O'Brien shared lessons from ten years of starting things during a University of Limerick CareersLab session, including the challenges and pivots involved in building ventures.",
+    tags: ["CareersLab", "Entrepreneurship", "Guest Talk"],
+    footer: "University of Limerick",
+    image: "assets/images/eoin.jpg",
+    imageAlt: "Eoin O'Brien presents a talk titled Problems, Pivots, Profits.",
+    visual: "template",
+    caption: "CAREERSLAB TALK"
+  },
+  {
+    category: "LEARNING EXPERIENCE",
+    context: "GUEST TALK",
+    title: "How to Do\nEverything Right",
+    description: "A University of Limerick talk by George Dierberger about doing everything right, still failing, and learning from setbacks.",
+    tags: ["Learning", "Resilience", "Guest Talk"],
+    footer: "University of Limerick",
+    image: "assets/images/george.jpg",
+    imageAlt: "George Dierberger presents a talk to students at the University of Limerick.",
+    visual: "template",
+    caption: "GUEST TALK"
+  },
+  {
+    category: "LEARNING EXPERIENCE",
+    context: "GUEST TALK",
+    title: "Shannonside\nCapital",
+    description: "A campus guest talk discussing misconceptions in SCA analysis, using Shannonside Capital as its case study.",
+    tags: ["Business Analysis", "Finance", "Guest Talk"],
+    footer: "University of Limerick",
+    image: "assets/images/shannonCapital.jpeg",
+    imageAlt: "A speaker presents a Shannonside Capital analysis to a class.",
+    visual: "template",
+    caption: "CAMPUS TALK"
+  },
+  {
+    category: "LEARNING EXPERIENCE",
+    context: "ISE WORKSHOP",
+    title: "Build a Student\nProfile",
+    description: "An ISE workshop on building a clear student profile, connecting with people and organisations, contributing, and protecting a digital footprint.",
+    tags: ["Professional Profile", "Networking", "Digital Privacy"],
+    footer: "University of Limerick",
+    image: "assets/images/sinead.jpg",
+    imageAlt: "A speaker leads an ISE workshop about student profiles and professional networking.",
+    visual: "template",
+    caption: "ISE WORKSHOP"
+  },
+  {
     category: "PROJECT TEMPLATE",
     context: "COMING SOON",
     title: "Your Next\nProject",
