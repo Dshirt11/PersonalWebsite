@@ -9,13 +9,13 @@
     >
     <meta name="theme-color" content="#17231f">
     <title>CV — Paddy Lawless</title>
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css?v=top-button-20261213">
     <script src="assets/js/script.js?v=project-evidence-20261213" defer></script>
   </head>
   <body class="cv-page">
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header cv-header">
+    <header class="site-header cv-header" id="top">
       <a class="wordmark" href="index.html" aria-label="Paddy Lawless, home">PL<span>.</span></a>
       <button
         class="menu-toggle"
@@ -28,8 +28,9 @@
         <span></span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="about.html">About</a>
-        <a href="index.html#work">Work</a>
+        <a href="index.html#top">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html">Projects</a>
         <a href="index.html#experience">Experience</a>
         <a href="cv.html" aria-current="page">CV</a>
         <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
@@ -200,8 +201,15 @@
 
     <footer class="site-footer">
       <a class="wordmark footer-mark" href="index.html" aria-label="Paddy Lawless, home">PL<span>.</span></a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html#top">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="cv.html" aria-current="page">CV</a>
+      </nav>
       <span>BUILT WITH CURIOSITY · <span id="current-year">2026</span></span>
-      <a href="#main">BACK TO TOP ↑</a>
+      <a class="footer-top-button" href="#top"><span>BACK TO TOP</span><span aria-hidden="true">↑</span></a>
     </footer>
   </body>
 </html>

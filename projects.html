@@ -6,13 +6,13 @@
     <meta name="description" content="Projects by Paddy Lawless, an Immersive Software Engineering student.">
     <meta name="theme-color" content="#17231f">
     <title>Projects — Paddy Lawless</title>
-    <link rel="stylesheet" href="assets/css/styles.css?v=projects-full-images-20261213">
+    <link rel="stylesheet" href="assets/css/styles.css?v=project-text-visible-20261213">
     <script src="assets/js/script.js?v=project-evidence-20261213" defer></script>
   </head>
   <body class="projects-page">
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <header class="site-header">
+    <header class="site-header" id="top">
       <a class="wordmark" href="index.html#top" aria-label="Paddy Lawless, home">PL<span>.</span></a>
       <button
         class="menu-toggle"
@@ -25,8 +25,9 @@
         <span></span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
-        <a href="about.html">About</a>
-        <a href="index.html#work" aria-current="page">Work</a>
+        <a href="index.html#top">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html" aria-current="page">Projects</a>
         <a href="index.html#experience">Experience</a>
         <a href="cv.html">CV</a>
         <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
@@ -40,12 +41,9 @@
     <main class="projects-page-main" id="main">
       <div class="section-wrap">
         <a class="projects-back-link" href="index.html#work"><span aria-hidden="true">←</span> Back to selected work</a>
-        <section aria-labelledby="all-projects-title">
-          <div class="section-kicker"><span>PROJECTS</span> A CLOSER LOOK</div>
-          <div class="projects-page-heading">
-            <h1 id="all-projects-title">All projects<span>.</span></h1>
-            <p>A collection of things I’ve built, explored, and learned from along the way.</p>
-          </div>
+        <section aria-labelledby="projects-section-title">
+          <h1 class="section-kicker projects-section-title" id="projects-section-title"><span>PROJECTS</span> A CLOSER LOOK</h1>
+          <p class="projects-intro">A collection of things I’ve built, explored, and learned from along the way.</p>
           <div class="all-projects-grid" id="all-projects-grid"></div>
         </section>
       </div>
@@ -53,8 +51,15 @@
 
     <footer class="site-footer">
       <a class="wordmark footer-mark" href="index.html#top" aria-label="Back to home">PL<span>.</span></a>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html#top">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="cv.html">CV</a>
+      </nav>
       <span>BUILT WITH CURIOSITY · <span id="current-year">2026</span></span>
-      <a href="index.html#work">BACK TO WORK ↑</a>
+      <a class="footer-top-button" href="#top"><span>BACK TO TOP</span><span aria-hidden="true">↑</span></a>
     </footer>
   </body>
 </html>
