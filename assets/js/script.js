@@ -111,6 +111,30 @@ const projects = [
     caption: "TINES HACKATHON"
   },
   {
+    category: "DEVOPS PROJECT",
+    context: "ASTRO · AWS",
+    title: "Astro Blog\nCI/CD Pipeline",
+    description: "Built an Astro-based sword blog and automated its delivery with GitHub Actions. The pipeline checks and tests the app, builds a Docker image, and deploys the container infrastructure to AWS using CDK, ECS, and CloudFront.",
+    tags: ["Astro", "GitHub Actions", "Docker", "AWS CDK"],
+    footer: "View repository",
+    link: "https://github.com/Dshirt11/cs4421-astro-blog",
+    newTab: true,
+    visual: "template",
+    caption: "DEVOPS PROJECT"
+  },
+  {
+    category: "COMPUTER ORGANISATION",
+    context: "JAVA · LINUX",
+    title: "Linux Hardware\nInspector",
+    description: "Developed a Java tool that reads CPU, memory, PCI, and USB information from Linux. It provides command-line reports and a Swing GUI with sortable, filterable tables, plus text and CSV exports and a multithreaded benchmark.",
+    tags: ["Java", "Linux", "Swing GUI", "System Information"],
+    footer: "View repository",
+    link: "https://github.com/Dshirt11/CompOrgProject1.1",
+    newTab: true,
+    visual: "template",
+    caption: "COMPUTER ORGANISATION"
+  },
+  {
     category: "LEARNING EXPERIENCE",
     context: "GUEST TALK",
     title: "Talk by\nBirgit Penzenstadler",
