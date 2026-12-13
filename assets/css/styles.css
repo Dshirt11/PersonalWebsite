@@ -865,6 +865,7 @@ p {
   font-size: 0.53rem;
 }
 
+.project-info h2,
 .project-info h3 {
   margin: 2rem 0 1.1rem;
   font-family: var(--display);
@@ -929,9 +930,105 @@ p {
 }
 
 .project-footnote {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
   margin: 1rem 0 0;
   color: #aab4ab;
   font-size: 0.68rem;
+}
+
+.project-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--lime);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.project-all-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.projects-page .site-header {
+  position: relative;
+  background: var(--ink);
+}
+
+.projects-page-main {
+  min-height: calc(100vh - 162px);
+  padding: clamp(3rem, 7vw, 6rem) 0;
+  background: var(--paper);
+}
+
+.projects-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 3rem;
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.projects-back-link:hover {
+  color: var(--accent-strong);
+}
+
+.projects-page-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 1.4rem 0 3rem;
+}
+
+.projects-page-heading h1 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(3rem, 7vw, 6rem);
+  font-weight: 500;
+  letter-spacing: -0.08em;
+  line-height: 0.98;
+}
+
+.projects-page-heading h1 span {
+  color: var(--accent-strong);
+}
+
+.projects-page-heading p {
+  max-width: 340px;
+  margin: 0 0 0.35rem;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+.all-projects-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 1.5rem;
+}
+
+.all-projects-grid .project-card {
+  min-height: 430px;
+}
+
+.all-projects-grid .project-visual {
+  min-height: 300px;
+}
+
+.all-projects-grid .project-info {
+  padding: clamp(1.35rem, 2.5vw, 2.5rem);
+}
+
+.all-projects-grid .project-info h2 {
+  margin-top: 1.4rem;
+  font-size: clamp(1.8rem, 2.5vw, 2.8rem);
 }
 
 .toolkit {
@@ -1774,6 +1871,7 @@ p {
     padding: 1.8rem 1.5rem;
   }
 
+  .project-info h2,
   .project-info h3 {
     margin-top: 1.5rem;
     font-size: 3rem;
@@ -1788,6 +1886,22 @@ p {
     flex-direction: column;
     gap: 1rem;
     margin-top: 1.8rem;
+  }
+
+  .projects-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .projects-back-link {
+    margin-bottom: 2rem;
+  }
+
+  .project-footnote {
+    align-items: flex-start;
+    flex-direction: column;
   }
 
   .skills-grid {

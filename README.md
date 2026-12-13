@@ -2,7 +2,7 @@
 
 ## Project layout
 
-- `index.html` and `cv.html` are the site pages.
+- `index.html`, `projects.html`, and `cv.html` are the site pages.
 - `assets/css/` and `assets/js/` contain the stylesheet and site behavior.
 - `assets/images/` and `assets/documents/` contain public site media and the downloadable CV.
 - `assets/images/local-only/` is ignored by Git for photos that should stay unpublished.

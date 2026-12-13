@@ -8,6 +8,7 @@ const errors = [];
 const requiredFiles = [
   "index.html",
   "cv.html",
+  "projects.html",
   "assets/css/styles.css",
   "assets/js/script.js",
   "assets/documents/CV.docx",
@@ -49,7 +50,7 @@ for (const file of requiredFiles) {
   readSiteFile(file);
 }
 
-for (const relativePath of ["index.html", "cv.html"]) {
+for (const relativePath of ["index.html", "cv.html", "projects.html"]) {
   const html = readSiteFile(relativePath);
   if (html) {
     const sourcePath = path.join(siteRoot, relativePath);

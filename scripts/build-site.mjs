@@ -7,6 +7,7 @@ const outputDirectory = path.join(projectRoot, "_site");
 const siteFiles = [
   "index.html",
   "cv.html",
+  "projects.html",
   "assets/css/styles.css",
   "assets/js/script.js",
   "assets/images/tempPhoto.jpeg",

@@ -208,11 +208,11 @@ const projects = [
 const projectItems = projects.filter((item) => item.category !== "LEARNING EXPERIENCE");
 const talkItems = projects.filter((item) => item.category === "LEARNING EXPERIENCE");
 
-const createProjectCard = (project, index, total, itemLabel) => {
+const createProjectCard = (project, index, total, itemLabel, isCarouselSlide = true) => {
   const element = document.createElement("article");
-  element.className = "project-card project-slide";
+  element.className = `project-card${isCarouselSlide ? " project-slide" : ""}`;
   element.setAttribute("aria-label", `${itemLabel} ${index + 1} of ${total}`);
-  element.setAttribute("aria-hidden", "true");
+  element.setAttribute("aria-hidden", String(isCarouselSlide));
 
   const visual = document.createElement("div");
   visual.className = `project-visual${project.visual === "web" ? " project-visual-web" : ""}${project.visual === "template" ? " project-visual-template" : ""}`;
@@ -277,7 +277,7 @@ const createProjectCard = (project, index, total, itemLabel) => {
   }
   info.append(topline);
 
-  const title = document.createElement("h3");
+  const title = document.createElement(isCarouselSlide ? "h3" : "h2");
   project.title.split("\n").forEach((line, lineIndex) => {
     if (lineIndex) title.append(document.createElement("br"));
     title.append(document.createTextNode(line));
@@ -325,6 +325,20 @@ const createProjectCard = (project, index, total, itemLabel) => {
   element.append(info);
   return element;
 };
+
+const allProjectsGrid = document.querySelector("#all-projects-grid");
+if (allProjectsGrid) {
+  projectItems.forEach((project, index) => {
+    const card = createProjectCard(project, index, projectItems.length, "Project", false);
+    allProjectsGrid.append(card);
+    const description = card.querySelector(".project-info > p");
+    const updateDescriptionFocus = () => {
+      description.tabIndex = description.scrollHeight > description.clientHeight + 1 ? 0 : -1;
+    };
+    updateDescriptionFocus();
+    window.addEventListener("resize", updateDescriptionFocus);
+  });
+}
 
 const initializeCarousel = (carousel, items, itemLabel) => {
   const track = carousel.querySelector(".project-track");
