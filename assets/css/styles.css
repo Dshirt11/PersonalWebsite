@@ -939,28 +939,46 @@ p {
   font-size: 0.68rem;
 }
 
-.project-all-link {
+.project-all-button {
   display: inline-flex;
+  min-height: 44px;
   align-items: center;
-  gap: 0.4rem;
-  color: var(--lime);
-  font-weight: 600;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--lime);
+  background: var(--lime);
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 700;
   white-space: nowrap;
+  transition: transform 180ms ease, background 180ms ease;
 }
 
-.project-all-link:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
+.project-all-button:hover {
+  transform: translateY(-2px);
+  background: #e4ff83;
+}
+
+.project-all-button span {
+  font-size: 1rem;
+  transition: transform 180ms ease;
+}
+
+.project-all-button:hover span {
+  transform: translate(2px, -2px);
 }
 
 .projects-page .site-header {
   position: relative;
+  z-index: 5;
   background: var(--ink);
 }
 
 .projects-page-main {
+  position: relative;
   min-height: calc(100vh - 162px);
-  padding: clamp(3rem, 7vw, 6rem) 0;
+  padding: clamp(2rem, 4vw, 3.75rem) 0;
   background: var(--paper);
 }
 
@@ -968,7 +986,7 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
   color: var(--ink-soft);
   font-size: 0.76rem;
   font-weight: 600;
@@ -983,13 +1001,13 @@ p {
   align-items: end;
   justify-content: space-between;
   gap: 2rem;
-  margin: 1.4rem 0 3rem;
+  margin: 1rem 0 2.25rem;
 }
 
 .projects-page-heading h1 {
   margin: 0;
   font-family: var(--display);
-  font-size: clamp(3rem, 7vw, 6rem);
+  font-size: clamp(3rem, 6vw, 5rem);
   font-weight: 500;
   letter-spacing: -0.08em;
   line-height: 0.98;
@@ -1015,11 +1033,15 @@ p {
 }
 
 .all-projects-grid .project-card {
-  min-height: 430px;
+  min-height: 400px;
 }
 
 .all-projects-grid .project-visual {
   min-height: 300px;
+}
+
+.all-projects-grid .project-image {
+  object-fit: contain;
 }
 
 .all-projects-grid .project-info {
