@@ -68,7 +68,7 @@ const projects = [
     category: "COMPETITION PROJECT",
     context: "BTYS & SCI-FEST",
     title: "Autonomous\nRobot Project",
-    description: "Designed and developed an autonomous robot for entry into BT Young Scientist and Sci-Fest. A hands-on opportunity to bring programming, engineering and problem-solving together.",
+    description: "Designed and developed an autonomous robot for entry into BT Young Scientist and Sci-Fest. A hands-on opportunity to bring programming, engineering and problem-solving together. It was a great learning experience to work on a project from start to finish, and to see the results of my work in action. I learned about the importance of testing and iterating on designs, as well as the joy I get from seeing my ideas come to life.",
     tags: ["Robotics", "Programming", "Engineering"],
     footer: "BT Young Scientist & Sci-Fest",
     image: "assets/images/robot.jpeg",
@@ -113,8 +113,12 @@ const projects = [
   {
     category: "LEARNING EXPERIENCE",
     context: "GUEST TALK",
-    title: "Tool\nPositionality",
-    description: "A guest session at the University of Limerick exploring positionality and identity in the context of research, engineering, and wellbeing.",
+    title: "Talk by\nBirgit Penzenstadler",
+    description: [
+      "A guest talk at the University of Limerick by ",
+      { text: "Birgit Penzenstadler", href: "https://www.linkedin.com/in/birgit-penzenstadler/" },
+      ", a professor of software engineering at California State University, sharing her experience and insights on identity, research, and positionality in the field of software engineering, how she has worked all over the world doing research that she enjoys. I realized how you can always find a way to do what you find interesting, as long as you are willing to work hard and be persistent."
+    ],
     tags: ["Identity", "Research", "Guest Talk"],
     footer: "University of Limerick",
     image: "assets/images/brirgit.jpg",
@@ -126,7 +130,7 @@ const projects = [
     category: "LEARNING EXPERIENCE",
     context: "CAREERSLAB",
     title: "Problems,\nPivots, Profits",
-    description: "Eoin O'Brien shared lessons from ten years of starting things during a University of Limerick CareersLab session, including the challenges and pivots involved in building ventures.",
+    description: [{ text: "Eoin O'Brien", href: "https://www.linkedin.com/in/eoin-obrien/" }, " shared his experience in building startups, including the challenges and pivots, as well as the failures involved in building ventures. I learned that failure is a part of the process, and that it is important to learn from failures and to be persistent in pursuing your goals, and that it is important to be open to change and to be willing to pivot when necessary."],
     tags: ["CareersLab", "Entrepreneurship", "Guest Talk"],
     footer: "University of Limerick",
     image: "assets/images/eoin.jpg",
@@ -138,7 +142,8 @@ const projects = [
     category: "LEARNING EXPERIENCE",
     context: "GUEST TALK",
     title: "How to Do\nEverything Right",
-    description: "A University of Limerick talk by George Dierberger about doing everything right, still failing, and learning from setbacks.",
+    description: ["A University of Limerick talk by ", { text: "George Dierberger", href: "https://www.linkedin.com/in/george-dierberger-265ba571/" },
+       " about innovation,doing everything right, still failing, and learning from setbacks. He talked about putting aside your ego, and being open to learning from others, and how to be resilient in the face of failure. When pitching ideas to investors, he learned that it is important to know what your audience concerns are and where they stand before ever pitching your idea so that you can address their concerns and show them how your idea is relevant to them."],
     tags: ["Learning", "Resilience", "Guest Talk"],
     footer: "University of Limerick",
     image: "assets/images/george.jpg",
@@ -150,35 +155,25 @@ const projects = [
     category: "LEARNING EXPERIENCE",
     context: "GUEST TALK",
     title: "Shannonside\nCapital",
-    description: "A campus guest talk discussing misconceptions in SCA analysis, using Shannonside Capital as its case study.",
+    description: ["A guest talk at the University of Limerick by ",  { text: "Brian Flynn", href: "https://www.linkedin.com/in/brianflynnsc/" }, "from", { text: "Shannonside Capital", href: "https://www.shannonsidecapital.com/" }, ", a venture capital firm, about how they invest in startups and what they look for in a startup. I learned that it is important to have a clear understanding of your market and your customers, and to be able to articulate your value proposition clearly and concisely."],
     tags: ["Business Analysis", "Finance", "Guest Talk"],
     footer: "University of Limerick",
     image: "assets/images/shannonCapital.jpeg",
     imageAlt: "A speaker presents a Shannonside Capital analysis to a class.",
     visual: "template",
-    caption: "CAMPUS TALK"
+    caption: "GUEST TALK"
   },
   {
     category: "LEARNING EXPERIENCE",
     context: "ISE WORKSHOP",
-    title: "Build a Student\nProfile",
-    description: "An ISE workshop on building a clear student profile, connecting with people and organisations, contributing, and protecting a digital footprint.",
-    tags: ["Professional Profile", "Networking", "Digital Privacy"],
+    title: "Interview\nSkills",
+    description: ["An ISE workshop run by ", { text: "Sinead English", href: "https://www.linkedin.com/in/sineadenglish/" }, " on developing effective interview skills, including preparing for interviews, answering common questions, and presenting yourself professionally."],
+    tags: ["Professional Development", "Communication", "Career Planning"],
     footer: "University of Limerick",
     image: "assets/images/sinead.jpg",
-    imageAlt: "A speaker leads an ISE workshop about student profiles and professional networking.",
+    imageAlt: "A speaker leads an ISE workshop about interview skills.",
     visual: "template",
     caption: "ISE WORKSHOP"
-  },
-  {
-    category: "PROJECT TEMPLATE",
-    context: "COMING SOON",
-    title: "Your Next\nProject",
-    description: "Replace this card with a new project. Add a short description, the technologies used, the role you played and the result or lesson gained.",
-    tags: ["Technology", "Skill", "Category"],
-    footer: "Add project name or link",
-    visual: "template",
-    caption: "ADD YOUR NEXT PROJECT"
   }
 ];
 
