@@ -13,6 +13,8 @@ const siteFiles = [
   "assets/images/robot.jpeg",
   "assets/images/whopHackathon.jpeg",
   "assets/images/tinesHackathon.jpg",
+  "assets/images/astroProject.png",
+  "assets/images/compOrg.png",
   "assets/images/brirgit.jpg",
   "assets/images/eoin.jpg",
   "assets/images/george.jpg",
