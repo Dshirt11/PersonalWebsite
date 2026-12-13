@@ -954,7 +954,7 @@ p {
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   margin-top: 3.6rem;
   border-top: 1px solid var(--subtle-line);
   border-bottom: 1px solid var(--subtle-line);
@@ -1499,9 +1499,22 @@ p {
     gap: 8%;
   }
 
+  .skills-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .skill-group {
     padding-right: 0.7rem;
     padding-left: 0.85rem;
+  }
+
+  .skill-group:nth-child(3n) {
+    border-right: 0;
+  }
+
+  .skill-group:nth-child(n + 4) {
+    padding-top: 1.3rem;
+    border-top: 1px solid var(--subtle-line);
   }
 
   .project-info {
@@ -1785,23 +1798,27 @@ p {
   .skill-group,
   .skill-group:first-child {
     min-height: 180px;
-    padding: 1rem 0.6rem 1rem 0;
+    padding: 1rem 0.6rem;
+    border-right: 1px solid var(--subtle-line);
   }
 
-  .skill-group:nth-child(2) {
+  .skill-group:nth-child(odd) {
+    padding-left: 0;
+  }
+
+  .skill-group:nth-child(even) {
     padding-left: 1rem;
     border-right: 0;
   }
 
-  .skill-group:nth-child(3) {
+  .skill-group:nth-child(n + 3) {
     padding-top: 1.3rem;
     border-top: 1px solid var(--subtle-line);
   }
 
-  .skill-group:last-child {
-    padding-top: 1.3rem;
-    padding-left: 1rem;
-    border-top: 1px solid var(--subtle-line);
+  .skill-group:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    border-right: 0;
   }
 
   .skill-group h3 {
