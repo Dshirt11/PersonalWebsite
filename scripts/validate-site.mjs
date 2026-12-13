@@ -7,8 +7,12 @@ const siteRoot = path.resolve(projectRoot, process.argv[2] ?? ".");
 const errors = [];
 const requiredFiles = [
   "index.html",
+  "about.html",
   "cv.html",
   "projects.html",
+  "experiences/future-mobility-campus-ireland.html",
+  "experiences/jaguar-land-rover.html",
+  "experiences/hospitality.html",
   "assets/css/styles.css",
   "assets/js/script.js",
   "assets/documents/CV.docx",
@@ -50,7 +54,15 @@ for (const file of requiredFiles) {
   readSiteFile(file);
 }
 
-for (const relativePath of ["index.html", "cv.html", "projects.html"]) {
+for (const relativePath of [
+  "index.html",
+  "about.html",
+  "cv.html",
+  "projects.html",
+  "experiences/future-mobility-campus-ireland.html",
+  "experiences/jaguar-land-rover.html",
+  "experiences/hospitality.html",
+]) {
   const html = readSiteFile(relativePath);
   if (html) {
     const sourcePath = path.join(siteRoot, relativePath);

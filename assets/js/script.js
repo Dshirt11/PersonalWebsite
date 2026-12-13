@@ -68,7 +68,7 @@ const projects = [
     category: "COMPETITION PROJECT",
     context: "BTYS & SCI-FEST",
     title: "Autonomous\nRobot Project",
-    description: "Designed and developed an autonomous robot for entry into BT Young Scientist and Sci-Fest. A hands-on opportunity to bring programming, engineering and problem-solving together. It was a great learning experience to work on a project from start to finish, and to see the results of my work in action. I learned about the importance of testing and iterating on designs, as well as the joy I get from seeing my ideas come to life.",
+    description: "I designed and developed an autonomous robot for BT Young Scientist and Sci-Fest. I combined programming and engineering to complete a functioning maze-navigation system to determine the optimal path, working through testing and design iterations to improve reliability. The outcome was a robot that could demonstrate the programmed behaviour in a competition setting.",
     tags: ["Robotics", "Programming", "Engineering"],
     footer: "BT Young Scientist & Sci-Fest",
     image: "assets/images/robot.jpeg",
@@ -81,9 +81,9 @@ const projects = [
     context: "Hackathon",
     title: "First\nHackathon",
     description: [
-      "Participated in my first hackathon held in our very own ISE building by ",
+      "At my first hackathon in the ISE building, hosted by ",
       { text: "John Hill", href: "https://www.linkedin.com/in/msuaajohn/" },
-      ", I designed my own website idea and built it using whop.com, creating a story tracker for authors to easily design their world and keep track of their characters, and pitched it to my class. I gained experience in rapid prototyping, design thinking, and presenting projects."
+      ", I took responsibility for my concept from idea to working prototype, using Whop.com to build a story tracker for authors. I chose a lightweight web prototype so it could be demonstrated quickly, then iterated the layout and features before pitching it to my class."
     ],
     tags: ["Whop", "Project Design", "Rapid Prototyping"],
     footer: "My Prototype",
@@ -99,10 +99,10 @@ const projects = [
     context: "Hackathon",
     title: "Tines\nHackathon",
     description: [
-      "Participated in a hackathon hosted by Tines in our ISE building, lead by two former ISE students, ",
-      { text: "Eoghan O'Mahony", href: "https://www.linkedin.com/in/eoghan-o-mahony1/" }, "and ",
+      "I took part in a hackathon hosted by Tines in the ISE building and led by former ISE students ",
+      { text: "Eoghan O'Mahony", href: "https://www.linkedin.com/in/eoghan-o-mahony1/" }, " and ",
       { text: "Conor Callanan", href: "https://www.linkedin.com/in/conor-callanan-767618253/" },
-      ". It was a great opportunity to learn about the Tines platform and how to use it to automate tasks and processes, as well as to meet two former ISE students who are now working in the tech industry. During the hackathon, my team designed an event planner designed for easy use to sell tickets and track participation for events using Tines 3b. I gained experience in working in a team, and in pitching projects to a panel of judges, and learned the importance of everyone having an understanding of what other team members are working on and how it all fits together."
+      ". I contributed to a team event-planning solution that used Tines workflows to support ticket sales and attendance tracking. We had to divide the work, agree on how the information would flow, and explain dependencies clearly before presenting the finished prototype to a panel of judges."
     ],
     tags: ["Tines", "Project Design", "Teamwork"],
     image: "assets/images/tinesHackathon.jpg",
@@ -114,7 +114,7 @@ const projects = [
     category: "DEVOPS PROJECT",
     context: "ASTRO · AWS",
     title: "Astro Blog\nCI/CD Pipeline",
-    description: "Built an Astro-based sword blog and automated its delivery with GitHub Actions. The pipeline checks and tests the app, builds a Docker image, and deploys the container infrastructure to AWS using CDK, ECS, and CloudFront. I learned alot about the DevOps process, including continuous integration and continuous deployment, as well as how to use GitHub Actions, Docker, and AWS CDK to automate the delivery of a web application.",
+    description: "I built an Astro sword blog and automated its delivery from source to AWS. I used GitHub Actions for checks and tests, Docker to package the application, and AWS CDK, ECS, and CloudFront for deployment infrastructure. The challenge was connecting build, test, container, and deployment stages into one dependable pipeline.",
     tags: ["Astro", "GitHub Actions", "Docker", "AWS CDK"],
     image: "assets/images/astroProject.png",
     imageAlt: "Screenshot of the Astro Sword Guide blog homepage.",
@@ -128,7 +128,7 @@ const projects = [
     category: "COMPUTER ORGANISATION",
     context: "JAVA · LINUX",
     title: "Linux Hardware\nInspector",
-    description: "Developed a Java tool in a group of students that reads CPU, memory, PCI, and USB information from Linux. It provides command-line reports and a Swing GUI with sortable, filterable tables, plus text and CSV exports and a multithreaded benchmark. It was a great learning experience to learn more about the inner workings of computer hardware and how to access it from software, as well as to work in a team to design and implement a complex project.",
+    description: "As part of a student group, I helped develop a Java application that reads CPU, memory, PCI, and USB information from Linux. I worked on producing a useful system report and a practical interface, with command-line output, a sortable Swing GUI, text and CSV exports, and a multithreaded benchmark. The result was one application that could present hardware information to both technical and general users.",
     tags: ["Java", "Linux", "Swing GUI", "System Information"],
     image: "assets/images/compOrg.png",
     imageAlt: "Linux hardware inspector displaying a system hardware report.",

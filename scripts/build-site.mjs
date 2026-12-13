@@ -6,8 +6,12 @@ const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "
 const outputDirectory = path.join(projectRoot, "_site");
 const siteFiles = [
   "index.html",
+  "about.html",
   "cv.html",
   "projects.html",
+  "experiences/future-mobility-campus-ireland.html",
+  "experiences/jaguar-land-rover.html",
+  "experiences/hospitality.html",
   "assets/css/styles.css",
   "assets/js/script.js",
   "assets/images/tempPhoto.jpeg",
@@ -21,6 +25,9 @@ const siteFiles = [
   "assets/images/george.jpg",
   "assets/images/shannonCapital.jpeg",
   "assets/images/sinead.jpg",
+  "assets/images/FMCI.png",
+  "assets/images/JLR.jpg",
+  "assets/images/Vaughans.jpg",
   "assets/documents/CV.docx",
 ];
 
