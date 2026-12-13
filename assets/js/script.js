@@ -177,10 +177,13 @@ const projects = [
   }
 ];
 
-const createProjectCard = (project, index) => {
+const projectItems = projects.filter((item) => item.category !== "LEARNING EXPERIENCE");
+const talkItems = projects.filter((item) => item.category === "LEARNING EXPERIENCE");
+
+const createProjectCard = (project, index, total, itemLabel) => {
   const element = document.createElement("article");
   element.className = "project-card project-slide";
-  element.setAttribute("aria-label", `Project ${index + 1} of ${projects.length}`);
+  element.setAttribute("aria-label", `${itemLabel} ${index + 1} of ${total}`);
   element.setAttribute("aria-hidden", "true");
 
   const visual = document.createElement("div");
@@ -295,19 +298,18 @@ const createProjectCard = (project, index) => {
   return element;
 };
 
-const carousel = document.querySelector(".project-carousel");
-if (carousel) {
+const initializeCarousel = (carousel, items, itemLabel) => {
   const track = carousel.querySelector(".project-track");
   const dotsContainer = carousel.querySelector(".project-dots");
-  projects.forEach((project, index) => {
-    track.append(createProjectCard(project, index));
+  items.forEach((project, index) => {
+    track.append(createProjectCard(project, index, items.length, itemLabel));
 
     const dot = document.createElement("button");
     dot.className = `project-dot${index === 0 ? " is-active" : ""}`;
     dot.type = "button";
     dot.setAttribute("role", "tab");
     dot.setAttribute("aria-selected", String(index === 0));
-    dot.setAttribute("aria-label", `Show project ${index + 1}`);
+    dot.setAttribute("aria-label", `Show ${itemLabel} ${index + 1}`);
     dotsContainer.append(dot);
   });
 
@@ -473,4 +475,13 @@ if (carousel) {
 
   showSlide(0);
   updateDescriptionFocus();
-}
+};
+
+document.querySelectorAll(".project-carousel").forEach((carousel) => {
+  const isTalksCarousel = carousel.dataset.collection === "talks";
+  initializeCarousel(
+    carousel,
+    isTalksCarousel ? talkItems : projectItems,
+    isTalksCarousel ? "Talk" : "Project"
+  );
+});

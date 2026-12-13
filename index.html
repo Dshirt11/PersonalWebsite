@@ -10,7 +10,7 @@
     <meta name="theme-color" content="#17231f">
     <title>Paddy Lawless — Software Engineering Student</title>
     <link rel="stylesheet" href="assets/css/styles.css">
-    <script src="assets/js/script.js?v=50744f6" defer></script>
+    <script src="assets/js/script.js?v=portfolio-sections-20261213" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -102,20 +102,40 @@
             </div>
             <p>A first step into combining code, engineering and the real world.</p>
           </div>
-          <div class="project-carousel" role="region" aria-label="Selected projects" aria-roledescription="carousel">
-            <div class="project-track" id="project-track"></div>
-            <div class="project-controls">
-              <button class="project-control project-prev" type="button" aria-label="Previous project" aria-controls="project-track">
-                <span aria-hidden="true">←</span>
-              </button>
-              <div class="project-dots" id="project-cards" role="tablist" aria-label="Choose a project">
+          <section class="work-group" aria-labelledby="projects-title">
+            <h3 class="work-group-title" id="projects-title">Projects</h3>
+            <div class="project-carousel" data-collection="projects" data-item-label="project" role="region" aria-label="Projects" aria-roledescription="carousel">
+              <div class="project-track" id="project-track"></div>
+              <div class="project-controls">
+                <button class="project-control project-prev" type="button" aria-label="Previous project" aria-controls="project-track">
+                  <span aria-hidden="true">←</span>
+                </button>
+                <div class="project-dots" id="project-cards" role="tablist" aria-label="Choose a project">
+                </div>
+                <button class="project-control project-next" type="button" aria-label="Next project" aria-controls="project-track">
+                  <span aria-hidden="true">→</span>
+                </button>
               </div>
-              <button class="project-control project-next" type="button" aria-label="Next project" aria-controls="project-track">
-                <span aria-hidden="true">→</span>
-              </button>
             </div>
-          </div>
-          <p class="project-footnote">Use the controls to explore the selected projects.</p>
+            <p class="project-footnote">Use the arrows, dots, or swipe to explore the projects.</p>
+          </section>
+          <section class="work-group" aria-labelledby="talks-title">
+            <h3 class="work-group-title" id="talks-title">Talks &amp; Workshops</h3>
+            <div class="project-carousel" data-collection="talks" data-item-label="talk" role="region" aria-label="Talks and workshops" aria-roledescription="carousel">
+              <div class="project-track" id="talk-track"></div>
+              <div class="project-controls">
+                <button class="project-control project-prev" type="button" aria-label="Previous talk" aria-controls="talk-track">
+                  <span aria-hidden="true">←</span>
+                </button>
+                <div class="project-dots" id="talk-cards" role="tablist" aria-label="Choose a talk or workshop">
+                </div>
+                <button class="project-control project-next" type="button" aria-label="Next talk" aria-controls="talk-track">
+                  <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+            <p class="project-footnote">Use the arrows, dots, or swipe to explore talks and workshops.</p>
+          </section>
         </div>
       </section>
 
